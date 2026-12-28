@@ -1,0 +1,6 @@
+<resources>
+    <color name="row_even">#FFFFFF</color>
+    <color name="row_odd">#F1F5F9</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+</resources>

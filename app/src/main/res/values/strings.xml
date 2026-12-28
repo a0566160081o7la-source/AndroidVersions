@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Android Versions</string>
+    <string name="sort_button_text">Sort: A-Z</string>
+    <string name="selected_format">You selected: %1$s (%2$s)</string>
+</resources>
